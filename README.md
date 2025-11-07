@@ -1,8 +1,4 @@
 
-  # News and Events Website Design
-
-  This is a code bundle for News and Events Website Design. The original project is available at https://www.figma.com/design/FqJvfi2dhpjiRLERJP2SPc/News-and-Events-Website-Design.
-
   ## Running the code
 
   Run `npm i` to install the dependencies.
